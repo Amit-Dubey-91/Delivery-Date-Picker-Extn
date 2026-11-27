@@ -1,0 +1,11 @@
+{
+  "heading": "Date de livraison souhaitée",
+  "label": "Sélectionnez votre date de livraison souhaitée",
+  "rulesHint": "Disponible du {{minDate}} au {{maxDate}} (délai de traitement de {{processingDays}} jours). Les dimanches et jours fériés ne sont pas disponibles.",
+  "selectedDate": "Date de livraison sélectionnée : {{date}}",
+  "noDateSelected": "Veuillez sélectionner une date de livraison avant de finaliser votre commande.",
+  "saving": "Enregistrement de la date de livraison...",
+  "saveError": "Impossible d'enregistrer votre date de livraison. Veuillez réessayer.",
+  "invalidDateError": "La date sélectionnée n'est pas disponible pour la livraison. Veuillez choisir une autre date.",
+  "attributesNotSupported": "La sélection de la date de livraison n'est pas prise en charge dans ce mode de paiement."
+}

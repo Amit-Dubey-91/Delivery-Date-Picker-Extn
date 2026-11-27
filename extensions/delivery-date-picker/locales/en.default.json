@@ -1,0 +1,11 @@
+{
+  "heading": "Preferred delivery date",
+  "label": "Select your preferred delivery date",
+  "rulesHint": "Available from {{minDate}} to {{maxDate}} ({{processingDays}}-day processing). Sundays and holidays are unavailable.",
+  "selectedDate": "Selected delivery date: {{date}}",
+  "noDateSelected": "Please select a delivery date before completing your order.",
+  "saving": "Saving delivery date...",
+  "saveError": "Could not save your delivery date. Please try again.",
+  "invalidDateError": "The selected date is not available for delivery. Please choose another date.",
+  "attributesNotSupported": "Delivery date selection is not supported in this checkout flow."
+}

@@ -1,0 +1,18 @@
+query CartValidationsGenerateRunInput {
+  buyerJourney {
+    step
+  }
+  cart {
+    attribute(key: "preferred_delivery_date") {
+      value
+    }
+  }
+  shop {
+    localTime {
+      date
+    }
+    metafield(namespace: "custom", key: "delivery_date_config") {
+      jsonValue
+    }
+  }
+}
